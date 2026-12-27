@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hotel room booking</title>
+</head>
+<body align="center">
+    <h1>Hotel Room Booking Form</h1>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="checkin">Check-in Date:</label>
+        <input type="date" id="checkin" name="checkin" required><br><br>
+
+        <label for="checkout">Check-out Date:</label>
+        <input type="date" id="checkout" name="checkout" required><br><br>
+
+        <label for="room">Room Type:</label>
+        <select id="room" name="room" required>
+            <option value="">Select a room type</option>
+            <option value="single">Single Bed</option>
+            <option value="double">Double Bed</option>
+            <option value="suite">Suite</option>
+        </select><br><br>
+
+        <label for="requests">Special Requests:</label><br>
+        <textarea id="requests" name="requests" rows="4" cols="50"></textarea><br><br>
+
+        <input type="submit" value="Book now">
+        <input type="reset" value="Reset Form">
+    </form>
+
+    <h3>
+        Name: Vansh Saharawat
+        <br>
+        Admission Number: 2026B01010367
+        <br>
+        Branch: CSE     
+        <br>
+        Github Id:vanshsaharawat29-vs!
+    </h3>
+</body>
+</html>
